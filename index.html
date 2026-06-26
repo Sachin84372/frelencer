@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SkillBridge | Freelancer Marketplace for Students</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===================== Navbar ===================== -->
+    <header class="navbar">
+      <div class="logo">SkillBridge</div>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#freelancers">Freelancers</a></li>
+          <li><a href="#jobs">Jobs</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle" id="menuToggle">&#9776;</div>
+      </nav>
+    </header>
+
+    <!-- ===================== Hero ===================== -->
+    <section class="hero reveal" id="home">
+      <div class="hero-text">
+        <h1>Freelancer Marketplace for Students</h1>
+        <p>
+          Connect student freelancers with startups, businesses, and clients.
+          Find projects, showcase skills, and earn while learning.
+        </p>
+        <button class="btn" id="getStartedBtn">Get Started</button>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+          alt="Students working together"
+        />
+      </div>
+    </section>
+
+    <!-- ===================== Search Section ===================== -->
+    <section class="search-section reveal" id="searchSection">
+      <h2>Find Freelancers / Projects</h2>
+      <p class="search-subtitle">
+        Search by skill, technology, service, freelancer name, or project type.
+        Example: React, Web Development, Video Editing, Poster Design
+      </p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search freelancers, jobs, projects... (e.g. web development)"
+        />
+        <button id="searchBtn">Search</button>
+        <button id="resetBtn" class="reset-btn">Reset</button>
+      </div>
+
+      <div id="searchStatus" class="search-status"></div>
+
+      <!-- Search Results -->
+      <div class="search-results-wrapper">
+        <div class="search-results-header">
+          <h3>Search Results</h3>
+          <p id="resultsHint">
+            Top matching freelancers and projects will appear here.
+          </p>
+        </div>
+
+        <div class="search-results-grid" id="searchResultsGrid">
+          <!-- JS se results aayenge -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Freelancers Section ===================== -->
+    <section class="cards-section reveal" id="freelancers">
+      <h2>Top Student Freelancers</h2>
+
+      <div class="cards-container" id="freelancerCards">
+        <div
+          class="card"
+          data-type="freelancer"
+          data-skill="web development html css bootstrap landing page frontend javascript portfolio"
+        >
+          <img
+            src="https://randomuser.me/api/portraits/men/32.jpg"
+            alt="Rahul Sharma"
+          />
+          <h3>Rahul Sharma</h3>
+          <p>Web Developer</p>
+          <span>HTML, CSS, Bootstrap, JavaScript</span>
+        </div>
+
+        <div
+          class="card"
+          data-type="freelancer"
+          data-skill="react javascript frontend ui design web app dashboard"
+        >
+          <img
+            src="https://randomuser.me/api/portraits/women/44.jpg"
+            alt="Priya Verma"
+          />
+          <h3>Priya Verma</h3>
+          <p>Frontend Developer</p>
+          <span>React, JavaScript, UI Design</span>
+        </div>
+
+        <div
+          class="card"
+          data-type="freelancer"
+          data-skill="video editing premiere pro reels youtube editing motion graphics"
+        >
+          <img
+            src="https://randomuser.me/api/portraits/men/45.jpg"
+            alt="Aditya Singh"
+          />
+          <h3>Aditya Singh</h3>
+          <p>Video Editor</p>
+          <span>Premiere Pro, Reels, YouTube</span>
+        </div>
+
+        <div
+          class="card"
+          data-type="freelancer"
+          data-skill="graphic design canva photoshop branding poster social media"
+        >
+          <img
+            src="https://randomuser.me/api/portraits/women/55.jpg"
+            alt="Neha Joshi"
+          />
+          <h3>Neha Joshi</h3>
+          <p>Graphic Designer</p>
+          <span>Canva, Photoshop, Branding</span>
+        </div>
+
+        <div
+          class="card"
+          data-type="freelancer"
+          data-skill="content writing seo blog article copywriting website content"
+        >
+          <img
+            src="https://randomuser.me/api/portraits/men/65.jpg"
+            alt="Aman Mehta"
+          />
+          <h3>Aman Mehta</h3>
+          <p>Content Writer</p>
+          <span>SEO Blogs, Articles, Copywriting</span>
+        </div>
+
+        <div
+          class="card"
+          data-type="freelancer"
+          data-skill="social media management instagram facebook marketing brand content"
+        >
+          <img
+            src="https://randomuser.me/api/portraits/women/68.jpg"
+            alt="Sneha Kapoor"
+          />
+          <h3>Sneha Kapoor</h3>
+          <p>Social Media Manager</p>
+          <span>Instagram, Facebook, Content Planning</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Jobs Section ===================== -->
+    <section class="cards-section jobs reveal" id="jobs">
+      <h2>Latest Freelance Jobs</h2>
+
+      <div class="job-list" id="jobCards">
+        <div
+          class="job-card"
+          data-type="job"
+          data-job="website landing page design responsive startup html css web development frontend javascript"
+          data-title="Website Landing Page Design"
+          data-desc="Need a responsive landing page for a startup website with hero section, services, contact form and mobile responsiveness."
+          data-skills="HTML, CSS, JavaScript, Responsive Design"
+          data-budget="₹3,000"
+          data-deadline="5 Days"
+          data-client="Startup Founder"
+        >
+          <h3>Website Landing Page Design</h3>
+          <p>Need a responsive landing page for a startup website.</p>
+          <span>Budget: ₹3,000</span>
+        </div>
+
+        <div
+          class="job-card"
+          data-type="job"
+          data-job="instagram reel editor video editing reels youtube premiere pro content editing social media"
+          data-title="Instagram Reel Editor"
+          data-desc="Looking for a student editor to create 10 engaging reels every month for a creator brand."
+          data-skills="Premiere Pro, Reels Editing, Motion Graphics"
+          data-budget="₹5,000"
+          data-deadline="7 Days"
+          data-client="Content Creator"
+        >
+          <h3>Instagram Reel Editor</h3>
+          <p>Looking for a student editor to create 10 reels per month.</p>
+          <span>Budget: ₹5,000</span>
+        </div>
+
+        <div
+          class="job-card"
+          data-type="job"
+          data-job="college event poster design graphic design social media banners photoshop canva"
+          data-title="College Event Poster Design"
+          data-desc="Need creative poster, banner and social media creatives for a college fest campaign."
+          data-skills="Photoshop, Canva, Poster Design"
+          data-budget="₹2,000"
+          data-deadline="3 Days"
+          data-client="College Event Team"
+        >
+          <h3>College Event Poster Design</h3>
+          <p>Need creative poster + social media banners for college fest.</p>
+          <span>Budget: ₹2,000</span>
+        </div>
+
+        <div
+          class="job-card"
+          data-type="job"
+          data-job="react frontend developer dashboard ui javascript web app admin panel"
+          data-title="React Frontend Dashboard"
+          data-desc="Need a student frontend developer to build a responsive admin dashboard UI with charts, sidebar and cards."
+          data-skills="React, JavaScript, Dashboard UI"
+          data-budget="₹7,000"
+          data-deadline="10 Days"
+          data-client="EdTech Startup"
+        >
+          <h3>React Frontend Dashboard</h3>
+          <p>Need a student frontend developer to build a dashboard UI.</p>
+          <span>Budget: ₹7,000</span>
+        </div>
+
+        <div
+          class="job-card"
+          data-type="job"
+          data-job="content writer blog article seo website writing copywriting"
+          data-title="Blog Content Writer"
+          data-desc="Write 8 SEO-friendly blog posts for an education website with research and formatting."
+          data-skills="SEO, Blog Writing, Content Strategy"
+          data-budget="₹4,000"
+          data-deadline="6 Days"
+          data-client="Education Website"
+        >
+          <h3>Blog Content Writer</h3>
+          <p>Write 8 SEO-friendly blog posts for an education website.</p>
+          <span>Budget: ₹4,000</span>
+        </div>
+
+        <div
+          class="job-card"
+          data-type="job"
+          data-job="social media manager instagram post planning brand content content calendar"
+          data-title="Social Media Content Manager"
+          data-desc="Need someone to plan and manage Instagram content, captions and posting schedule for a brand."
+          data-skills="Instagram Strategy, Content Planning"
+          data-budget="₹6,000"
+          data-deadline="8 Days"
+          data-client="Lifestyle Brand"
+        >
+          <h3>Social Media Content Manager</h3>
+          <p>Need someone to plan and manage Instagram content for a brand.</p>
+          <span>Budget: ₹6,000</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Services ===================== -->
+    <section class="services reveal" id="services">
+      <h2>Popular Services</h2>
+
+      <div class="service-grid">
+        <div class="service-box">Web Development</div>
+        <div class="service-box">Graphic Designing</div>
+        <div class="service-box">Video Editing</div>
+        <div class="service-box">Content Writing</div>
+        <div class="service-box">UI/UX Design</div>
+        <div class="service-box">Social Media Management</div>
+      </div>
+    </section>
+
+    <!-- ===================== Contact ===================== -->
+    <section class="contact reveal" id="contact">
+      <h2>Join SkillBridge</h2>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea
+          id="message"
+          placeholder="Tell us your skill or project..."
+          required
+        ></textarea>
+        <button type="submit">Submit</button>
+      </form>
+
+      <p id="formMessage"></p>
+    </section>
+
+    <!-- ===================== Footer ===================== -->
+    <!-- ===================== Footer ===================== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Left -->
+        <div class="footer-box">
+          <h2 class="footer-logo">SkillBridge</h2>
+          <p>
+            A Freelancer Marketplace for Students where young talent can connect
+            with clients, showcase skills, and grow their freelance career.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#freelancers">Freelancers</a></li>
+            <li><a href="#jobs">Jobs</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-box">
+          <h3>Services</h3>
+          <ul class="footer-links">
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Graphic Designing</a></li>
+            <li><a href="#">Video Editing</a></li>
+            <li><a href="#">Content Writing</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-box">
+          <h3>Contact</h3>
+          <p>Email: support@skillbridge.com</p>
+          <p>Phone: +91 98765 43210</p>
+          <p>Location: Chandigarh, India</p>
+
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 SkillBridge | All Rights Reserved</p>
+        <button id="scrollTopBtn" class="scroll-top-btn">↑</button>
+      </div>
+    </footer>
+
+    <!-- ===================== Project Modal ===================== -->
+    <div class="modal" id="projectModal">
+      <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <h2 id="modalTitle">Project Title</h2>
+        <p id="modalDesc"></p>
+
+        <div class="modal-info">
+          <div><strong>Skills:</strong> <span id="modalSkills"></span></div>
+          <div><strong>Budget:</strong> <span id="modalBudget"></span></div>
+          <div><strong>Deadline:</strong> <span id="modalDeadline"></span></div>
+          <div><strong>Client:</strong> <span id="modalClient"></span></div>
+        </div>
+
+        <button class="apply-btn" id="applyBtn">Apply Now</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
